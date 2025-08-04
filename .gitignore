@@ -18,7 +18,8 @@ target/
 *.iws
 *.iml
 *.ipr
-
+# Ignore db.properties
+db.properties
 ### NetBeans ###
 /nbproject/private/
 /nbbuild/
